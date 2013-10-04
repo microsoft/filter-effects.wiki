@@ -94,7 +94,7 @@ Note that you need `ID_CAP_MEDIALIB_PHOTO` capability to store images into the m
 
 # Adding a new filter #
 
-You can modify the existing filter or you can easily add a new one. For a new filter, just implement [the abstract base class](source:/filtereffects/FilterEffects/AbstractFilter.cs). Basically, the only method you need to implement is `DefineFilter()`. Tip: For an easy start, copy the source of any of the existing filters. To add the new filter to the collection, just add a new line to `CreateFilters()` method of [FilterPreviewPage](source:/filtereffects/FilterEffects/FilterPreviewPage.xaml.cs) class:
+You can modify the existing filter or you can easily add a new one. For a new filter, just implement [the abstract base class](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/AbstractFilter.cs). Basically, the only method you need to implement is `DefineFilter()`. Tip: For an easy start, copy the source of any of the existing filters. To add the new filter to the collection, just add a new line to `CreateFilters()` method of [FilterPreviewPage](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/FilterPreviewPage.xaml.cs) class:
 
 ```c#
 private void CreateFilters()
@@ -111,7 +111,7 @@ private void CreateFilters()
 
 # Creating a custom control to modify the filter properties #
 
-The `FilterPropertiesControl` class, implemented in [FilterPropertiesControl.xaml](source:/filtereffects/FilterEffects/FilterPropertiesControl.xaml) and [FilterPropertiesControl.xaml.cs](source:/filtereffects/FilterEffects/FilterPropertiesControl.xaml.cs), is placeholder for custom controls used to manipulate the filter properties. Since different filters have different kind of parameters, the controls are filter specific. Thus, a concrete filter class, derived from `AbstractFilter`, has to know how to populate the controls. Below is an example of how the controls are populated for the [CarShowFilter class](source:/filtereffects/FilterEffects/CarShowFilter.cs):
+The `FilterPropertiesControl` class, implemented in [FilterPropertiesControl.xaml](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/FilterPropertiesControl.xaml) and [FilterPropertiesControl.xaml.cs](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/FilterPropertiesControl.xaml.cs), is placeholder for custom controls used to manipulate the filter properties. Since different filters have different kind of parameters, the controls are filter specific. Thus, a concrete filter class, derived from `AbstractFilter`, has to know how to populate the controls. Below is an example of how the controls are populated for the [CarShowFilter class](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/CarShowFilter.cs):
 
 ```c#
 public override bool AttachControl(FilterPropertiesControl control)
