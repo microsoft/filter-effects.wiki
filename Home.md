@@ -1,4 +1,6 @@
-![Screenshot](https://raw.github.com/nokia-developer/filter-effects/master/doc/screenshots/filter_effects_ss_3_wvga.png)
+![Screenshot 1](https://raw.github.com/nokia-developer/filter-effects/master/doc/screenshots/filter_effects_ss_3_small.png)&nbsp;
+![Screenshot 2](https://raw.github.com/nokia-developer/filter-effects/master/doc/screenshots/filter_effects_ss_4_small.png)&nbsp;
+![Screenshot 3](https://raw.github.com/nokia-developer/filter-effects/master/doc/screenshots/filter_effects_ss_8_small.png)
 
 # Overview #
 
