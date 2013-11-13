@@ -1,4 +1,8 @@
+![Screenshot](https://raw.github.com/nokia-developer/filter-effects/master/doc/screenshots/filter_effects_ss_3_wvga.png)
+
 # Overview #
+
+![Architecture](https://raw.github.com/nokia-developer/filter-effects/master/doc/filter_effects_architecture.png)
 
 The example architecture is kept simple; the main functionality is implemented in two classes: [MainPage](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/MainPage.xaml.cs) and [FilterPreviewPage](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/FilterPreviewPage.xaml.cs). However, for easy addition of new filters, a simple, abstract base class for each filter is implemented, namely [AbstractFilter](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/AbstractFilter.cs). Implementing a filter requires but few lines of code (see, for example, [CartoonFilter.cs](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/CartoonFilter.cs)). [DataContext class](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/DataContext.cs) implements the singleton pattern and holds the memory streams of camera data. [FilterPropertiesControl class](https://github.com/nokia-developer/filter-effects/blob/master/FilterEffects/FilterPropertiesControl.xaml.cs) is a custom XAML control which is populated by a concrete filter class. The control is composed of other controls which can be used to manipulate the properties of the filter associated with the control.
 
